@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indigo's bio</title>
+    <link rel="icon" type="image/png"
+    href="holy tank.png">
+</head>
+<body>
+<header style="background-color: navy;">
+    <h1 style="color: aliceblue;">★ welcome to my bio!!!!!!!</h1>
+<pre style="color: aliceblue;">
+    <b>hi im indigo and im like the coolest person you'll ever meet</b>
+    <i>video intro down there ⇩</i>
+
+</pre>
+
+</header>
+<hr>
+
+    <video controls muted autoplay loop playsinline width="500"> 
+           <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <h1 id="trollMessage" style="display: none;">LOL! get trolled, NOOB!</h1>
+    
+
+<script>
+const video = document.querySelector("video");
+const message = document.getElementById("trollMessage");
+
+function revealMessage() {
+    message.style.display = "block";
+}
+
+video.addEventListener("playing", revealMessage);
+
+if (!video.paused) {
+    revealMessage();
+}
+</script>
+
+</body>
+</html>
