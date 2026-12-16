@@ -48,18 +48,17 @@
     
 
 <script>
-const video = document.querySelector("video");
+const video = document.getElementById("v");
 const message = document.getElementById("trollMessage");
 
-function revealMessage() {
+setTimeout(() => {
+    video.src = "video.mp4";
+    video.play();
+}, 5000);
+
+video.addEventListener("playing", () => {
     message.style.display = "block";
-}
-
-video.addEventListener("playing", revealMessage);
-
-if (!video.paused) {
-    revealMessage();
-}
+});   
 </script>
 
 </body>
